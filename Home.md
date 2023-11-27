@@ -1,1 +1,1 @@
-https://2-dontsharethislink.celsoazevedo.com/file/filesc/LMC8.4_R18F1.apk
+https://cd2.holoiso.ru.eu.org/HoloISO_5.0.1_stable-20230823_f3bbb0d973_release-1-x86_64.iso
